@@ -48,20 +48,22 @@ header {
 
 #shareIcons {
     position: absolute;
-    top: 50px;
     margin-top: 5px;
     list-style: none;
     height: 0;
     overflow: hidden;
-    transition: all ease-in-out 1s;
+    cursor: pointer;
+    
+    transition: all ease-in-out 0.5s;
+    transform: translateX(-45%);
 }
 #shareIcons > li > img {
     width: 35px;
     height: 35px;
 }
-#shareIcons:hover {
+#shareNav:hover #shareIcons {
     height: 250px;
-    transition: all ease-in-out 1s;
+    transition: all ease-in-out 0.5s;
 }
 /* === nav === */
 
@@ -129,6 +131,7 @@ header {
 
 /* === item === */
 .item {
+    position: relative;
     width: 535px;
     height: 250px;
     color: white;
@@ -137,6 +140,10 @@ header {
     background-repeat: no-repeat;
     background-size: cover;
     overflow: auto;
+}
+
+.itemTitle {
+    font-size: 30px;
 }
 
 .item:nth-child(1) {
@@ -150,6 +157,34 @@ header {
 .item:nth-child(3) {
     background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url(../asset/사진/photo\ \(24\).jpg);
 }
+
+#shortCuts {
+    width: 70px;
+    height: 70px;
+    position: absolute;
+    top: 70%;
+    right: 10%;
+    animation: mov infinite 1s;
+}
+@keyframes mov {
+    0%{
+        right: 50px;
+    }
+    25%{
+        right: 55px;
+    }
+    50%{
+        right: 50px;
+    }
+    85%{
+        right: 45px;
+    }
+    100%{
+        right: 50px;
+
+    }
+}
+
 /* === item === */
 
 /* ===== main content ===== */

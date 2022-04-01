@@ -1,0 +1,70 @@
+html,
+body {
+    margin: 0;
+    padding: 0;
+}
+
+/* ===== header ===== */
+header {
+    width: 100%;
+    display: flex;
+    background-color: rgb(24, 24, 24);
+    align-items: center;
+}
+
+
+#header_contentArea {
+    width: 60%;
+    height: 44px;
+    margin: 0 auto;
+
+    display: flex;
+    justify-content: space-between;
+}
+
+/* header title */
+#header_contentArea>p {
+    color: white;
+    font-size: 25px;
+    margin: auto 0;
+}
+
+/* === nav === */
+#nav {
+    display: flex;
+    margin: auto 0;
+}
+
+/* nav > icons(share, hambuger) */
+#nav>div>img {
+    width: 24px;
+    height: 24px;
+    
+    margin-left: 10px;
+    margin-right: 10px;
+    cursor: pointer;
+}
+
+
+#shareIcons {
+    position: absolute;
+    margin-top: 5px;
+    list-style: none;
+    height: 0;
+    overflow: hidden;
+    cursor: pointer;
+    
+    transition: all ease-in-out 0.5s;
+    transform: translateX(-45%);
+}
+#shareIcons > li > img {
+    width: 35px;
+    height: 35px;
+}
+#shareNav:hover #shareIcons {
+    height: 250px;
+    transition: all ease-in-out 0.5s;
+}
+/* === nav === */
+
+/* ===== header ===== */
