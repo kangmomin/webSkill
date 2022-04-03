@@ -248,6 +248,25 @@ header {
 }
 /* ===== sub2 guide ===== */
 
+#sub2_attendanceCheck {
+    margin: 0 auto;
+    width: 60%;
+    height: 400px;
+    border: 1px solid rgb(151, 151, 151);
+    margin-top: 100px;
+    margin-bottom: 100px;
+    display: flex;
+}
+#sub2_sign {
+    width: 40%;
+    height: 100%;
+    background-color: rgb(0, 119, 255);
+    display: flex;
+}
+#sub2_sub2_signTitle {
+    color: white;   
+    margin: 0 auto;
+}
 /* ========== sub2 ========== */
 
 
