@@ -4,10 +4,27 @@ p {
     margin: 0;
     padding: 0;
 }
+body {
+    display: flex;
+    flex-direction: column;
+}
 .stamp {
     width: 100px;
     height: 100px;
     background-image: url(../asset/icon/stamp.svg);
+}
+.d-none {
+    display: none;
+}
+.btn {
+    background-color: rgb(0, 108, 248);
+    color: white;
+    width: 130px;
+    height: 40px;
+    font-size: large;
+    border-radius: 4px;
+    border: 0;
+    cursor: pointer;
 }
 /* ===== header ===== */
 header {
@@ -15,6 +32,7 @@ header {
     display: flex;
     background-color: rgb(24, 24, 24);
     align-items: center;
+    z-index: 10;
 }
 
 
@@ -197,6 +215,56 @@ header {
 
 
 
+/* ========== sub1 ========== */
+#sub1_mainContent {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    display: flex;
+    width: 60%;
+    height: 100%;
+    background-color: #f0f0f0;
+}
+#map {
+    width: 750px;
+    height: 750px;
+}
+.c:hover { fill: rgb(182, 182, 182); }
+
+/* ===== sub1_list ===== */
+#sub1_list {
+    border: 1px solid black;
+    margin: auto 0;
+    width: 350px;
+    height: 400px;
+    display: flex;
+    flex-direction: column;
+    background-color: white;
+    border-radius: 10px;
+    text-align: center;
+}
+#sub1_listImg {
+    width: 100px;
+    height: 100px;
+    margin: 0 auto;
+    border-radius: 50%;
+    margin-top: 20px;
+    border: 1px solid black;
+}
+#sub1_info {
+    margin-top: 25px;
+}
+.sub1_listTitle {
+    margin: 5px;
+    font-size: larger;
+    font-weight: bolder;
+}
+/* ===== sub1_list ===== */
+/* ========== sub1 ========== */
+
+
+
 /* ========== sub2 ========== */
 #sub2_manual {
     width: 100%;
@@ -242,13 +310,6 @@ header {
 }
 #sub2_startBtn {
     margin-top: 40px;
-    background-color: rgb(0, 108, 248);
-    color: white;
-    width: 130px;
-    height: 40px;
-    font-size: large;
-    border-radius: 4px;
-    border: 0;
 }
 /* ===== sub2 guide ===== */
 
@@ -279,7 +340,6 @@ header {
     margin-top: 100px;
     color: white;
     font-size: 50px;
-    font-weight: 20px;
     margin-bottom: 20px;
 }
 #sub2_signDesc { font-size: 20px; }
@@ -328,6 +388,14 @@ header {
 /* === stamp example === */
 /* ===== attendance check ===== */
 
+#sub2_gameBackGround {
+    position: fixed;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+}
 /* ===== game modal ==== */
 #sub2_gameModal {
     position: fixed;
@@ -335,17 +403,39 @@ header {
     left: 50%;
     transform: translate(-50%, -50%);
 
-    width: 50%;
-    height: 800px;
-    z-index: 10;
+    width: 70%;
+    height: 900px;
+    background-color: rgb(255, 255, 255);
+    /* display: flex; */
+}
+/* === card === */
+#sub2_card {
+    display: flex;
+    flex-wrap: wrap;
+    width: 700px;
+}
+.card {
+    width: 150px;
+    height: 200px;
+    border-radius: 10px;
+    margin: 10px;
     background-color: rgb(151, 151, 151);
 }
-#sub2_gameBackGround {
-    width: 100%;
-    height: 100%;
-    background-color: rgba(0, 0, 0, 0.5);
-    z-index: 1;
+/* === card === */
+/* === controller === */
+#controller {
+    display: flex;
+    flex-direction: column;
+    margin: auto auto;
 }
+#gameTime { font-size: 150px; }
+#sub2_controlBtn { 
+    margin: auto auto;
+}
+#sub2_showHint { background-color: #232323; }
+/* === controller === */
+
+
 /* ===== game modal ==== */
 /* ========== sub2 ========== */
 
